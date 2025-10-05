@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body{
+ font-family: 'geist', sans-serif;
+}
+
+@layer utilities {
+  .font-phudu {
+    font-family: 'Phudu', cursive;
+  }
+  .font-geist {
+    font-family: 'Geist', sans-serif;
+  }
+}
